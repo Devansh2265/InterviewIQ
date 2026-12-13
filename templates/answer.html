@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Answer · InterviewIQ{% endblock %}
+{% block content %}
+<div class="page-intro"><div class="eyebrow">LIVE PRACTICE / 02 · {{ role|upper }}</div><h1>Think it through.<br><em>Explain it clearly.</em></h1><p>Take your time. A strong technical answer explains the concept and why it matters.</p></div>
+<div class="panel question-panel"><div class="question-meta"><span>{{ question.topic }}</span><span>{{ difficulty }} LEVEL</span></div><div class="question-number">QUESTION 01</div><h2>{{ question.question }}</h2><form method="post" action="{{ url_for('evaluate') }}"><label for="answer">YOUR ANSWER</label><textarea id="answer" name="answer" rows="9" placeholder="Structure your response. Define the concept, explain how it works, and include an example..." required minlength="15"></textarea><div class="form-foot"><span>Tip: aim for a clear explanation with a practical example.</span><button class="btn primary" type="submit">Evaluate answer ↗</button></div></form></div>
+{% endblock %}

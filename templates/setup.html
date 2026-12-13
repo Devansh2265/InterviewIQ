@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}Start Practice · InterviewIQ{% endblock %}
+{% block content %}
+<div class="page-intro"><div class="eyebrow">PRACTICE SESSION / 01</div><h1>Set your <em>direction.</em></h1><p>Choose a track and focus area. We'll select a question for your practice session.</p></div>
+<form class="panel setup-panel" method="post">
+  <label>01 / INTERVIEW TRACK<select name="role">{% for role in roles %}<option>{{ role }}</option>{% endfor %}</select></label>
+  <label>02 / FOCUS AREA<select name="topic">{% for topic in ["Mixed","Data Structures","OOP","Databases","Web Development","Python","Statistics","Machine Learning"] %}<option>{{ topic }}</option>{% endfor %}</select></label>
+  <label>03 / DIFFICULTY<select name="difficulty"><option>Beginner</option><option selected>Intermediate</option><option>Advanced</option></select></label>
+  <div class="note"><span>✦</span><div><b>How evaluation works</b><p>Your answer is reviewed for expected concept coverage, depth, and structure. You'll see what you covered and what to improve.</p></div></div>
+  <button class="btn primary full" type="submit">Generate my question <span>↗</span></button>
+</form>
+{% endblock %}
